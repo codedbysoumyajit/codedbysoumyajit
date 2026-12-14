@@ -1,6 +1,6 @@
-<!--
-  Soumyajit Das | codedbysoumyajit
-  Visual theme: Midnight • Indigo • Electric Blue • Cyan
+ <!--
+ Soumyajit Das | codedbysoumyajit
+ Visual theme: Midnight • Indigo • Electric Blue • Cyan
 -->
 
 <div align="center">
@@ -21,7 +21,7 @@
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=818CF8&center=true&vCenter=true&width=650&lines=Building+things+for+the+web+%F0%9F%8C%90;Crafting+backends+that+solve+real+problems;Exploring+Linux%2C+Cloud+%26+Open+Source;Turning+ideas+into+working+software+%E2%9C%A8" alt="Animated developer introduction"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=818CF8&center=true&vCenter=true&width=650&lines=Building+things+for+the+web+%F0%9F%8C%90;Crafting+backends+that+solve+real+problems;Exploring+Linux%2C+Cloud+%26+Open+Source;Exploring+Cybersecurity+%26+Network+Security;Turning+ideas+into+working+software+%E2%9C%A8" alt="Animated developer introduction"/>
 
 <br/>
 
@@ -33,19 +33,21 @@
 
 ## 🌌 About Me
 
-Hey, I'm **Soumyajit Das** — a developer who enjoys turning ideas into software and learning how things work under the hood.
+Hey, I'm **Soumyajit Das** — a developer, Linux enthusiast, and curious mind who enjoys understanding how technology works beneath the surface.
 
-I build web applications, backend systems, and developer tools. Beyond writing code, I'm fascinated by Linux, open-source software, networking, and the infrastructure that powers modern applications.
+I enjoy building web applications, backend systems, and developer tools, primarily exploring **Go and Python**. I'm equally interested in the systems behind software — from operating systems and networking to cloud infrastructure and security.
 
-- 💻 Building web applications, APIs, and practical software tools
-- 🐹 Exploring Go and performance-conscious development
-- 🐧 Linux enthusiast and open-source advocate
-- ☁️ Learning cloud computing, networking, and DevOps
-- 🔐 Interested in cybersecurity and privacy-focused engineering
-- 🌱 Always experimenting, learning, and building something new
+Recently, I've been exploring **cybersecurity**, focusing on network security, traffic analysis, and defensive security while building my foundations with tools like Wireshark and Nmap.
+
+- 💻 Building web applications, APIs, and developer tools
+- 🐹 Exploring Go, Python, and performance-oriented programming
+- 🐧 Daily Linux user with an interest in operating systems
+- 🌐 Learning networking, cloud computing, and system infrastructure
+- 🔐 Exploring cybersecurity, threat analysis, and Blue Team operations
+- 🛠️ Experimenting with open-source projects and practical tools
 
 <p align="center">
-  <em>Build something useful. Understand it deeply. Make it better.</em>
+  <em>Build. Break. Understand. Secure. Repeat.</em>
 </p>
 
 ## ⚡ Tech Stack
@@ -72,14 +74,14 @@ I build web applications, backend systems, and developer tools. Beyond writing c
   <a href="https://github.com/codedbysoumyajit/Phoenix-XShare">
     <img src="https://github-readme-stats.shion.dev/api/pin/?username=codedbysoumyajit&repo=Phoenix-XShare&theme=tokyonight&hide_border=true" width="49%" alt="Phoenix XShare repository card"/>
   </a>
-  <a href="https://github.com/codedbysoumyajit/zerok-vault">
-    <img src="https://github-readme-stats.shion.dev/api/pin/?username=codedbysoumyajit&repo=KernelView-Go&theme=tokyonight&hide_border=true" width="49%" alt="ZeroK Vault repository card"/>
+  <a href="https://github.com/codedbysoumyajit/KernelView-Go">
+    <img src="https://github-readme-stats.shion.dev/api/pin/?username=codedbysoumyajit&repo=KernelView-Go&theme=tokyonight&hide_border=true" width="49%" alt="KernelView repository card"/>
   </a>
 </p>
 
 ### 🔐 Phoenix Drive
 
-a secure, self-hosted cloud storage and file sharing workspace.
+A secure, self-hosted cloud storage and file sharing workspace.
 
 - Private file uploads with optional encryption
 - MongoDB-backed application functionality
@@ -94,7 +96,7 @@ a secure, self-hosted cloud storage and file sharing workspace.
 
 ### 🤖 Neurova AI
 
-a privacy-first, premium chat application designed to bring the power of multiple state-of-the-art LLMs right to your pocket.
+A privacy-first, premium chat application designed to bring the power of multiple state-of-the-art LLMs right to your pocket.
 
 - Multi-Model Support
 - Local, Isolated Multi-User Profiles
@@ -117,7 +119,7 @@ A Go-based system information and monitoring utility inspired by the Linux comma
 <p>
   <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go"/>
   <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux"/>
-  <a href="https://github.com/codedbysoumyajit?tab=repositories"><strong>Explore repositories ↗</strong></a>
+  <a href="https://github.com/codedbysoumyajit/KernelView-Go"><strong>Explore project ↗</strong></a>
 </p>
 
 ## 🏆 Certifications
@@ -126,15 +128,19 @@ A Go-based system information and monitoring utility inspired by the Linux comma
   <a href="https://www.credly.com/badges/17f94fe9-0245-46b3-bc20-faaea8aa1bbe/public_url">
     <img src="https://img.shields.io/badge/IBM-Python_for_Data_Science-1F70C1?style=for-the-badge&logo=ibm&logoColor=white" alt="IBM Python for Data Science"/>
   </a>
-  <a href="https://www.credly.com/badges/d7e47c75-2435-421c-8b14-aa369493fba2/public_url">
-    <img src="https://img.shields.io/badge/IBM-Data_Analysis_with_Python-1F70C1?style=for-the-badge&logo=ibm&logoColor=white" alt="IBM Data Analysis with Python"/>
-  </a>
-  <br/>
   <a href="https://www.credly.com/badges/fa1bb045-90ba-4fcb-adf4-16140ed7cc8d/public_url">
     <img src="https://img.shields.io/badge/Cisco-Networking_Basics-049FD9?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco Networking Basics"/>
   </a>
+  <br/>
   <a href="https://www.credly.com/badges/2e2fa9b9-4dd0-4aab-9263-7ed362f2bd19/public_url">
     <img src="https://img.shields.io/badge/Linux_Foundation-Introduction_to_Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux Foundation Introduction to Linux"/>
+  </a>
+  <a href="https://www.credly.com/badges/54606890-f094-4eac-88d5-bf1cd3df1bca/public_url">
+    <img src="https://img.shields.io/badge/Cisco-Introduction_to_Cybersecurity-049FD9?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco Introduction to Cybersecurity"/>
+  </a>
+  <br/>
+  <a href="https://www.credly.com/badges/0c973be4-bc4a-45f8-ae94-bc2b17118b6c/public_url">
+    <img src="https://img.shields.io/badge/Fortinet-NSE_1_Certified_in_Cybersecurity-EE3124?style=for-the-badge&logo=fortinet&logoColor=white" alt="Fortinet NSE 1 Certified in Cybersecurity"/>
   </a>
 </p>
 
@@ -185,4 +191,3 @@ A Go-based system information and monitoring utility inspired by the Linux comma
 </p>
 
 <!-- Keep building. Keep exploring. -->
-
